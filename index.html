@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGRO55 · Tienda y pedidos</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <div class="brand" id="brand" onclick="go('shop')">AGRO55</div>
+  <button class="nav" data-v="shop" onclick="go('shop')">Tienda</button>
+  <button class="nav" data-v="track" onclick="go('track')">Seguir pedido</button>
+  <button class="nav" data-v="whole" onclick="go('whole')">Mayoristas</button>
+  <button class="nav" data-v="staff" onclick="go('staff')">Personal</button>
+  <button class="nav" id="cartbtn" onclick="cartModal()">🛒 Carrito (0)</button>
+</header>
+<main id="main"></main>
+<div id="ov" class="hidden"><div id="modal"></div></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
